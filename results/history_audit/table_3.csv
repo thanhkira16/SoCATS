@@ -1,0 +1,5 @@
+split,last,weeks,songs,song_exits,artists,artist_exits
+followup,2026-11-20,2,320,39,281,29
+test,2026-11-06,14,2240,316,1917,245
+train,2026-05-01,61,9590,1348,8499,1082
+validation,2026-07-31,13,2080,257,1767,182

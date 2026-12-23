@@ -1,0 +1,43 @@
+{
+  "promote": false,
+  "contrasts": {
+    "LIST": {
+      "delta": 0.0037576318295137958,
+      "lo": 0.0024863764595943277,
+      "hi": 0.005148033973048133,
+      "blocks_won": 0,
+      "worst_level_delta": 0.006339367222614842,
+      "test_delta": 0.0025915510520941876,
+      "passed": false
+    },
+    "Nonlinear": {
+      "delta": 0.007250946785087509,
+      "lo": 0.004926083818090159,
+      "hi": 0.009883591695605131,
+      "blocks_won": 0,
+      "worst_level_delta": 0.007953529705819529,
+      "test_delta": 0.005153235333613393,
+      "passed": false
+    },
+    "PoolNonlinear": {
+      "delta": 0.0074616315438640534,
+      "lo": 0.005106237827115253,
+      "hi": 0.010111253343123348,
+      "blocks_won": 0,
+      "worst_level_delta": 0.0079337348339647,
+      "test_delta": 0.005345325242190099,
+      "passed": false
+    }
+  },
+  "sha256": "b2a24f5b99c21a0186d62f1c36d33d1d8b2fa0446feb4de76d8e91406087ac7a",
+  "reference_archive": true,
+  "fits": 846,
+  "primary_seeds": [
+    831,
+    1831,
+    2831
+  ],
+  "epoch": 48,
+  "bootstrap_draws": 10000,
+  "block_weeks": 3
+}

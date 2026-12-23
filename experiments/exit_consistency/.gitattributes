@@ -1,0 +1,3 @@
+# The school archive identifies the trainer and plan by their original byte hashes.
+frozen/* -text whitespace=cr-at-eol
+*.csv text eol=lf

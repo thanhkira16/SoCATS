@@ -1,0 +1,10 @@
+# CPython 3.11, Windows x64. CPU-only PyTorch.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.9.0
+scipy==1.17.1
+matplotlib==3.11.0
+joblib==1.5.3
+threadpoolctl==3.6.0

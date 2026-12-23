@@ -1,0 +1,38 @@
+panel,column,type,role,nullable
+level1_songs,chart,string,index or metadata,False
+level1_songs,country,string,index or metadata,False
+level1_songs,depth,integer,index or metadata,False
+level1_songs,origin,date,index or metadata,False
+level1_songs,target_week,date,index or metadata,False
+level1_songs,split,string,index or metadata,False
+level1_songs,song_id,string,index or metadata,False
+level1_songs,credit_id,string,index or metadata,False
+level1_songs,score_lag_0,decimal,history,False
+level1_songs,score_lag_1,decimal,history,False
+level1_songs,score_lag_2,decimal,history,False
+level1_songs,score_lag_3,decimal,history,False
+level1_songs,y_score,decimal,target,False
+level1_songs,y_exit,integer,target,False
+level2_credits,chart,string,index or metadata,False
+level2_credits,country,string,index or metadata,False
+level2_credits,depth,integer,index or metadata,False
+level2_credits,origin,date,index or metadata,False
+level2_credits,target_week,date,index or metadata,False
+level2_credits,split,string,index or metadata,False
+level2_credits,credit_id,string,index or metadata,False
+level2_credits,score_lag_0,decimal,history,False
+level2_credits,count_lag_0,integer,history,False
+level2_credits,best_lag_0,decimal,history,False
+level2_credits,score_lag_1,decimal,history,False
+level2_credits,count_lag_1,integer,history,False
+level2_credits,best_lag_1,decimal,history,False
+level2_credits,score_lag_2,decimal,history,False
+level2_credits,count_lag_2,integer,history,False
+level2_credits,best_lag_2,decimal,history,False
+level2_credits,score_lag_3,decimal,history,False
+level2_credits,count_lag_3,integer,history,False
+level2_credits,best_lag_3,decimal,history,False
+level2_credits,y_score,decimal,target,False
+level2_credits,y_exit,integer,target,False
+level2_credits,y_incumbent,decimal,target,False
+level2_credits,y_entrant,decimal,target,False

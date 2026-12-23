@@ -1,0 +1,9 @@
+{
+  "width": 64,
+  "rescue": 0.016802906448683014,
+  "seed": 831,
+  "epochs": 48,
+  "batch_size": 16,
+  "charts": ["Indonesia", "Indonesia Domestic", "Malaysia", "Malaysia Chinese", "Malaysia Domestic", "Philippines", "Singapore", "Singapore Regional", "Thailand", "Vietnam"],
+  "fixed_test_combined_brier": {"MOVE": 0.0820210952592452, "LIST": 0.08485949082055122, "JOINT": 0.08467115379632421}
+}

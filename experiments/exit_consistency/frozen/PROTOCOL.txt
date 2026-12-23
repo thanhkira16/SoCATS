@@ -1,0 +1,62 @@
+SoCATS school study | v1 | 20 December 2026 | retrospective development only
+Archived summaries, original labels and CPU baseline comparisons were seen before this plan.
+No fresh target issues. Do not select a new best model on these outcomes and call it confirmed.
+
+Target and origin
+Four observed issues including t. Current title is printed title plus whole printed byline.
+Forecast t+1 published ranking and exit on a given chart. The credited byline may retain another title.
+Zeros for absent items on observed issues. An entirely missing chart never creates an exit.
+The 889 chart/origin rows contain 14,230 song windows and 12,464 printed-byline windows.
+The source dates denote the start of measurement. These are next-issue forecasts.
+No claim of a pre-tracking seven-day lead. Image history is retrospective.
+
+Schedule and contrasts
+Batch units are whole charts. Fixed original fit uses 599 issues for training through target 2026-05-01.
+Next 290 issues contain validation (13 weeks), test (14), follow-up (2), kept separate.
+Expanding fits 1-5 have 13 non-overlapping target weeks each from 2025-08-01 with the
+training cutoff just before each block. They overlap fixed periods. Do not count twice.
+Use the first three complete paired seeds 831, 1831, 2831 for primary estimates at epoch 48.
+Other two seeds and epochs 12 and 24 assess stability. Never pick the best checkpoint on test.
+Use mean of per-seed paired Brier losses as primary, not loss after seed ensembling.
+For each 65-week comparison sample paired whole weeks across all charts using circular
+blocks of three weeks, 10,000 replicates seed 42, recompute row-weighted means.
+Show two-, four- and six-week sensitivity, the five blocks separately, and 14 weeks for context.
+No inferential intervals on two weeks. A partial grid is labelled incomplete. Report every arm.
+
+Primary candidate JOINT vs LIST and a nonlinear chart-only control (four lags, chart, HistGB)
+on combined song+byline Brier per row. Also compare to post-hoc Euclidean correction of
+the nonlinear control. Promote to a new prospective study only if reductions vs all three
+are at least 0.001, paired 95% upper limits below zero, at least 4 of 5 blocks favor JOINT,
+neither level has Brier degradation above 0.001 and the fixed test signs agree.
+This is a development stop rule. It gives no family-wise inference on reused data.
+Secondary metrics are Brier and AP at each level, rank RPS for songs, normalized point MAE
+(song score in [0,1], artist score summed), coherence violations and effects on calibration.
+Compare to persistence, MAE-trained HistGB, residual fit, sum of song scores, direct portfolio
+control and logistic full-image model available at the analysis site. No conditional medians additivity claim.
+
+LOCAL trains point residual + exit. ORD fits a rank distribution given survival plus an exit head.
+MOVE adds recent direction and an explicit shift kernel. LIST adds within-issue self-attention.
+JOINT adds pooling from member songs and bounds the all-gone probability between the
+Frechet limits. Artist exit is this probability times one minus the smoothed replacement
+frequency among all-gone training rows. This last frequency is an approximation.
+CAP clips excess rank marginals then redistributes only excess to available rank capacities.
+It preserves exit mass and bounds column sums. It is a heuristic with no RPS dominance claim.
+ORDERLESS removes the shift basis from JOINT. COVER keeps only the availability flag in the
+extra branch. VISION uses frozen 24 scalars + 16 fold-local PCs + coverage. SHUFFLE permutes
+content among available items in each issue, keeping availability unchanged. This is a diagnostic.
+No artist/channel names, future chart identity labels, platform counts or target fields as predictors.
+A byline has its own point score head. The network does not force equality to summed song medians.
+Delayed fits predict t+2 on a common observable support, including returns. Train target no later than
+the first evaluation origin. No images. Country tests exclude all charts of the target country while
+retaining the original chronological cutoff. Configurations with other widths/batches are sensitivity checks.
+The scheduled 846 fits comprise 300 main, 180 delayed, 150 country, 216 size checks.
+Budget is 9.5 training hours with complete-fit stopping and checkpoint priority for the main contrasts.
+Test metrics are calculated back at the analysis site only after the run.
+
+Output contract
+status.json records hashes and completion. Each fits/*.npz has anonymous issue idx, n_train,
+rescue, training loss and pred12, pred24, pred48 arrays [issue,20,5]. Channels are song score,
+song exit, byline score, byline exit, all-gone head (same as direct exit in non-joint arms).
+Use first K rows for songs and G rows for bylines. Optional pmf is [issue,20,21] for
+0=exit, 1=last rank through K=first rank. Full precision predictions, no raw media, no weights.
+Do not use partial archives as proof of the full schedule. Keep local logs and the source archive.

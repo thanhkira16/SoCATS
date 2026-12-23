@@ -1,0 +1,5 @@
+level,split,rows,covered
+song,train,9590,8871
+song,test,2240,2068
+artist,train,8499,7855
+artist,test,1917,1772

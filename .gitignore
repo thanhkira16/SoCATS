@@ -1,0 +1,9 @@
+
+/experiments/outputs/
+/work/
+/data/*
+!/data/feature_dictionary.csv
+!/data/schema.csv
+!/data/visual_schema.md
+__pycache__/
+!/data/README.md

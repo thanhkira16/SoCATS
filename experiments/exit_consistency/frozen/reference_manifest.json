@@ -1,0 +1,9 @@
+{
+  "charts.npz": "9438cf65f4db2a6ea1a2d839707d61a45b06ba14566a48f656f2fb68d8edf9fa",
+  "delayed.npz": "c21d85eafacbfcea8bb54ef9f141c18767391d07c47ecab8555a0f151a2581ad",
+  "check_inputs.py": "011148cd0f6d133d45b0b0e1ae7176410d1db1fb1e82b4362d0c6eabcd340e69",
+  "model.py": "a5181eb0d8e4fe22a0bea84bdcf177acf86e2189b9b0ee696c338d7db539f0d9",
+  "train.py": "3cba5ba1cfcd20c04869cc4941e8350e74c77bf5c2d4a92c321197de6b825f43",
+  "requirements-school.txt": "457c6f7f754d47e201358753205e8d8dc145c44fa7c657c02cc5d4360eaf5185",
+  "PROTOCOL.txt": "52292b5d6ebda2100b886d5361cc939a34e14a76a9ac5e76f276adcc2ebb689e"
+}

@@ -1,0 +1,136 @@
+level,field,definition
+Song,chart,Published chart list.
+Song,country,Market of the listed chart.
+Song,depth,Maximum number of positions on the list.
+Song,origin,First calendar date of the current chart week (Friday).
+Song,target_week,Friday one calendar week after the origin.
+Song,split,"Main chronological partition, based on target week."
+Song,song_id,Hashed normalized title and complete artist byline.
+Song,credit_id,Hashed normalized complete printed artist byline.
+Song,score_lag_0,"Normalized chart points (sum for artist rows), 0 weeks before origin; zero if absent."
+Song,score_lag_1,"Normalized chart points (sum for artist rows), 1 weeks before origin; zero if absent."
+Song,score_lag_2,"Normalized chart points (sum for artist rows), 2 weeks before origin; zero if absent."
+Song,score_lag_3,"Normalized chart points (sum for artist rows), 3 weeks before origin; zero if absent."
+Song,y_score,"Next-week normalized rank points, summed across songs for artist rows."
+Song,y_exit,"1 if absent from the same list next week, else 0."
+Song,video_id,YouTube ID from an unambiguous song-to-video mapping.
+Song,video_publish_date,Latest recorded chart-source publication date of the mapped video.
+Song,thumbnail_id,SHA-256 digest of decoded source JPEG file bytes.
+Song,image_width,"Original JPEG dimensions in pixels and width divided by height. Field 1 in the listed group: image_width, image_height, aspect_ratio."
+Song,image_height,"Original JPEG dimensions in pixels and width divided by height. Field 2 in the listed group: image_width, image_height, aspect_ratio."
+Song,aspect_ratio,"Original JPEG dimensions in pixels and width divided by height. Field 3 in the listed group: image_width, image_height, aspect_ratio."
+Song,sharpness,"Variance of the OpenCV 1-pixel-kernel Laplacian of 8-bit grayscale, and 1/(1+variance). The latter is a deterministic transform of the former. Field 1 in the listed group: sharpness, blur_level."
+Song,blur_level,"Variance of the OpenCV 1-pixel-kernel Laplacian of 8-bit grayscale, and 1/(1+variance). The latter is a deterministic transform of the former. Field 2 in the listed group: sharpness, blur_level."
+Song,dynamic_range,"q95−q05, and (q95−q05)/(q95+q05), set to zero for a zero denominator. Field 1 in the listed group: dynamic_range, contrast."
+Song,center_saliency,"Per-pixel saliency is Euclidean CIELAB distance from the frame mean. Center saliency is the fraction of total distance in the central 112 × 112 square. Balance is 1−abs(left sum−right sum)/total. For zero total, use 0.25 and 1. Field 1 in the listed group: center_saliency, visual_balance."
+Song,visual_balance,"Per-pixel saliency is Euclidean CIELAB distance from the frame mean. Center saliency is the fraction of total distance in the central 112 × 112 square. Balance is 1−abs(left sum−right sum)/total. For zero total, use 0.25 and 1. Field 2 in the listed group: center_saliency, visual_balance."
+Song,symmetry,"1−mean absolute luminance difference to the horizontal reflection. Foreground is the fraction above Otsu's threshold on the saliency map rescaled to 0–255. This is a color-contrast proxy. Field 1 in the listed group: symmetry, foreground_ratio."
+Song,foreground_ratio,"1−mean absolute luminance difference to the horizontal reflection. Foreground is the fraction above Otsu's threshold on the saliency map rescaled to 0–255. This is a color-contrast proxy. Field 2 in the listed group: symmetry, foreground_ratio."
+Song,face_count,"Count and union area fraction of OpenCV frontal-face Haar boxes on the grayscale frame (default frontal-face cascade, scale factor 1.1, five neighbors, minimum size 24 × 24). Field 1 in the listed group: face_count, face_area_ratio."
+Song,face_area_ratio,"Count and union area fraction of OpenCV frontal-face Haar boxes on the grayscale frame (default frontal-face cascade, scale factor 1.1, five neighbors, minimum size 24 × 24). Field 2 in the listed group: face_count, face_area_ratio."
+Song,mean_brightness,"Luminance mean and population standard deviation, and mean OpenCV HSV saturation divided by 255. Field 1 in the listed group: mean_brightness, brightness_std, mean_saturation."
+Song,brightness_std,"Luminance mean and population standard deviation, and mean OpenCV HSV saturation divided by 255. Field 2 in the listed group: mean_brightness, brightness_std, mean_saturation."
+Song,mean_saturation,"Luminance mean and population standard deviation, and mean OpenCV HSV saturation divided by 255. Field 3 in the listed group: mean_brightness, brightness_std, mean_saturation."
+Song,contrast,"q95−q05, and (q95−q05)/(q95+q05), set to zero for a zero denominator. Field 2 in the listed group: dynamic_range, contrast."
+Song,colorfulness,"Let a=R−G, b=(R+G)/2−B. The measure is hypot(sd(a),sd(b))+0.3 hypot(mean(a),mean(b)), with RGB in [0,1]. Field 1 in the listed group: colorfulness."
+Song,dark_pixel_ratio,"Fraction with Y strictly below 0.2 or above 0.8. Field 1 in the listed group: dark_pixel_ratio, bright_pixel_ratio."
+Song,bright_pixel_ratio,"Fraction with Y strictly below 0.2 or above 0.8. Field 2 in the listed group: dark_pixel_ratio, bright_pixel_ratio."
+Song,text_area_ratio,"Tesseract sparse-text mode 11 with English weights on a 640-pixel-wide RGB image, aspect ratio preserved. Keep nonempty word boxes with confidence ≥50. Count boxes and measure their union fraction. Contrast is the absolute difference of mean normalized luminance inside the union and in its surrounding 3-pixel ring. Contrast is missing without a usable ring; a valid image with zero detections has zero count and area. These are OCR box proxies. They depend on script, font and detection coverage. Field 2 in the listed group: text_region_count, text_area_ratio, text_background_contrast."
+Song,text_region_count,"Tesseract sparse-text mode 11 with English weights on a 640-pixel-wide RGB image, aspect ratio preserved. Keep nonempty word boxes with confidence ≥50. Count boxes and measure their union fraction. Contrast is the absolute difference of mean normalized luminance inside the union and in its surrounding 3-pixel ring. Contrast is missing without a usable ring; a valid image with zero detections has zero count and area. These are OCR box proxies. They depend on script, font and detection coverage. Field 1 in the listed group: text_region_count, text_area_ratio, text_background_contrast."
+Song,edge_density,"Fraction of nonzero Canny edge pixels (8-bit thresholds 100,200), and Shannon entropy in bits of the 256-bin grayscale histogram. Field 1 in the listed group: edge_density, image_entropy."
+Song,image_entropy,"Fraction of nonzero Canny edge pixels (8-bit thresholds 100,200), and Shannon entropy in bits of the 256-bin grayscale histogram. Field 2 in the listed group: edge_density, image_entropy."
+Song,text_background_contrast,"Tesseract sparse-text mode 11 with English weights on a 640-pixel-wide RGB image, aspect ratio preserved. Keep nonempty word boxes with confidence ≥50. Count boxes and measure their union fraction. Contrast is the absolute difference of mean normalized luminance inside the union and in its surrounding 3-pixel ring. Contrast is missing without a usable ring; a valid image with zero detections has zero count and area. These are OCR box proxies. They depend on script, font and detection coverage. Field 3 in the listed group: text_region_count, text_area_ratio, text_background_contrast."
+Song,thumbnail_available,Indicator for decoded and publication-date-eligible thumbnail.
+Song,clip_pc_01,Coordinate 1 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_02,Coordinate 2 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_03,Coordinate 3 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_04,Coordinate 4 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_05,Coordinate 5 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_06,Coordinate 6 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_07,Coordinate 7 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_08,Coordinate 8 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_09,Coordinate 9 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_10,Coordinate 10 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_11,Coordinate 11 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_12,Coordinate 12 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_13,Coordinate 13 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_14,Coordinate 14 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_15,Coordinate 15 of the training-fitted PCA projection of the frozen CLIP embedding.
+Song,clip_pc_16,Coordinate 16 of the training-fitted PCA projection of the frozen CLIP embedding.
+Artist,chart,Published chart list.
+Artist,country,Market of the listed chart.
+Artist,depth,Maximum number of positions on the list.
+Artist,origin,First calendar date of the current chart week (Friday).
+Artist,target_week,Friday one calendar week after the origin.
+Artist,split,"Main chronological partition, based on target week."
+Artist,credit_id,Hashed normalized complete printed artist byline.
+Artist,score_lag_0,"Normalized chart points (sum for artist rows), 0 weeks before origin; zero if absent."
+Artist,count_lag_0,"Number of listed songs for the byline, 0 weeks before origin; zero if absent."
+Artist,best_lag_0,"Highest single-song normalized score for the byline, 0 weeks before origin; zero if absent."
+Artist,score_lag_1,"Normalized chart points (sum for artist rows), 1 weeks before origin; zero if absent."
+Artist,count_lag_1,"Number of listed songs for the byline, 1 weeks before origin; zero if absent."
+Artist,best_lag_1,"Highest single-song normalized score for the byline, 1 weeks before origin; zero if absent."
+Artist,score_lag_2,"Normalized chart points (sum for artist rows), 2 weeks before origin; zero if absent."
+Artist,count_lag_2,"Number of listed songs for the byline, 2 weeks before origin; zero if absent."
+Artist,best_lag_2,"Highest single-song normalized score for the byline, 2 weeks before origin; zero if absent."
+Artist,score_lag_3,"Normalized chart points (sum for artist rows), 3 weeks before origin; zero if absent."
+Artist,count_lag_3,"Number of listed songs for the byline, 3 weeks before origin; zero if absent."
+Artist,best_lag_3,"Highest single-song normalized score for the byline, 3 weeks before origin; zero if absent."
+Artist,y_score,"Next-week normalized rank points, summed across songs for artist rows."
+Artist,y_exit,"1 if absent from the same list next week, else 0."
+Artist,y_incumbent,Next-week artist points from songs present at origin.
+Artist,y_entrant,Next-week artist points from other titles.
+Artist,weighted_image_width,"Mean across currently charted songs, weighted by current score among songs with an observed value. Original JPEG dimensions in pixels and width divided by height. Field 1 in the listed group: image_width, image_height, aspect_ratio."
+Artist,weighted_image_height,"Mean across currently charted songs, weighted by current score among songs with an observed value. Original JPEG dimensions in pixels and width divided by height. Field 2 in the listed group: image_width, image_height, aspect_ratio."
+Artist,weighted_aspect_ratio,"Mean across currently charted songs, weighted by current score among songs with an observed value. Original JPEG dimensions in pixels and width divided by height. Field 3 in the listed group: image_width, image_height, aspect_ratio."
+Artist,weighted_sharpness,"Mean across currently charted songs, weighted by current score among songs with an observed value. Variance of the OpenCV 1-pixel-kernel Laplacian of 8-bit grayscale, and 1/(1+variance). The latter is a deterministic transform of the former. Field 1 in the listed group: sharpness, blur_level."
+Artist,weighted_blur_level,"Mean across currently charted songs, weighted by current score among songs with an observed value. Variance of the OpenCV 1-pixel-kernel Laplacian of 8-bit grayscale, and 1/(1+variance). The latter is a deterministic transform of the former. Field 2 in the listed group: sharpness, blur_level."
+Artist,weighted_dynamic_range,"Mean across currently charted songs, weighted by current score among songs with an observed value. q95−q05, and (q95−q05)/(q95+q05), set to zero for a zero denominator. Field 1 in the listed group: dynamic_range, contrast."
+Artist,weighted_center_saliency,"Mean across currently charted songs, weighted by current score among songs with an observed value. Per-pixel saliency is Euclidean CIELAB distance from the frame mean. Center saliency is the fraction of total distance in the central 112 × 112 square. Balance is 1−abs(left sum−right sum)/total. For zero total, use 0.25 and 1. Field 1 in the listed group: center_saliency, visual_balance."
+Artist,weighted_visual_balance,"Mean across currently charted songs, weighted by current score among songs with an observed value. Per-pixel saliency is Euclidean CIELAB distance from the frame mean. Center saliency is the fraction of total distance in the central 112 × 112 square. Balance is 1−abs(left sum−right sum)/total. For zero total, use 0.25 and 1. Field 2 in the listed group: center_saliency, visual_balance."
+Artist,weighted_symmetry,"Mean across currently charted songs, weighted by current score among songs with an observed value. 1−mean absolute luminance difference to the horizontal reflection. Foreground is the fraction above Otsu's threshold on the saliency map rescaled to 0–255. This is a color-contrast proxy. Field 1 in the listed group: symmetry, foreground_ratio."
+Artist,weighted_foreground_ratio,"Mean across currently charted songs, weighted by current score among songs with an observed value. 1−mean absolute luminance difference to the horizontal reflection. Foreground is the fraction above Otsu's threshold on the saliency map rescaled to 0–255. This is a color-contrast proxy. Field 2 in the listed group: symmetry, foreground_ratio."
+Artist,weighted_face_count,"Mean across currently charted songs, weighted by current score among songs with an observed value. Count and union area fraction of OpenCV frontal-face Haar boxes on the grayscale frame (default frontal-face cascade, scale factor 1.1, five neighbors, minimum size 24 × 24). Field 1 in the listed group: face_count, face_area_ratio."
+Artist,weighted_face_area_ratio,"Mean across currently charted songs, weighted by current score among songs with an observed value. Count and union area fraction of OpenCV frontal-face Haar boxes on the grayscale frame (default frontal-face cascade, scale factor 1.1, five neighbors, minimum size 24 × 24). Field 2 in the listed group: face_count, face_area_ratio."
+Artist,weighted_mean_brightness,"Mean across currently charted songs, weighted by current score among songs with an observed value. Luminance mean and population standard deviation, and mean OpenCV HSV saturation divided by 255. Field 1 in the listed group: mean_brightness, brightness_std, mean_saturation."
+Artist,weighted_brightness_std,"Mean across currently charted songs, weighted by current score among songs with an observed value. Luminance mean and population standard deviation, and mean OpenCV HSV saturation divided by 255. Field 2 in the listed group: mean_brightness, brightness_std, mean_saturation."
+Artist,weighted_mean_saturation,"Mean across currently charted songs, weighted by current score among songs with an observed value. Luminance mean and population standard deviation, and mean OpenCV HSV saturation divided by 255. Field 3 in the listed group: mean_brightness, brightness_std, mean_saturation."
+Artist,weighted_contrast,"Mean across currently charted songs, weighted by current score among songs with an observed value. q95−q05, and (q95−q05)/(q95+q05), set to zero for a zero denominator. Field 2 in the listed group: dynamic_range, contrast."
+Artist,weighted_colorfulness,"Mean across currently charted songs, weighted by current score among songs with an observed value. Let a=R−G, b=(R+G)/2−B. The measure is hypot(sd(a),sd(b))+0.3 hypot(mean(a),mean(b)), with RGB in [0,1]. Field 1 in the listed group: colorfulness."
+Artist,weighted_dark_pixel_ratio,"Mean across currently charted songs, weighted by current score among songs with an observed value. Fraction with Y strictly below 0.2 or above 0.8. Field 1 in the listed group: dark_pixel_ratio, bright_pixel_ratio."
+Artist,weighted_bright_pixel_ratio,"Mean across currently charted songs, weighted by current score among songs with an observed value. Fraction with Y strictly below 0.2 or above 0.8. Field 2 in the listed group: dark_pixel_ratio, bright_pixel_ratio."
+Artist,weighted_text_area_ratio,"Mean across currently charted songs, weighted by current score among songs with an observed value. Tesseract sparse-text mode 11 with English weights on a 640-pixel-wide RGB image, aspect ratio preserved. Keep nonempty word boxes with confidence ≥50. Count boxes and measure their union fraction. Contrast is the absolute difference of mean normalized luminance inside the union and in its surrounding 3-pixel ring. Contrast is missing without a usable ring; a valid image with zero detections has zero count and area. These are OCR box proxies. They depend on script, font and detection coverage. Field 2 in the listed group: text_region_count, text_area_ratio, text_background_contrast."
+Artist,weighted_text_region_count,"Mean across currently charted songs, weighted by current score among songs with an observed value. Tesseract sparse-text mode 11 with English weights on a 640-pixel-wide RGB image, aspect ratio preserved. Keep nonempty word boxes with confidence ≥50. Count boxes and measure their union fraction. Contrast is the absolute difference of mean normalized luminance inside the union and in its surrounding 3-pixel ring. Contrast is missing without a usable ring; a valid image with zero detections has zero count and area. These are OCR box proxies. They depend on script, font and detection coverage. Field 1 in the listed group: text_region_count, text_area_ratio, text_background_contrast."
+Artist,weighted_edge_density,"Mean across currently charted songs, weighted by current score among songs with an observed value. Fraction of nonzero Canny edge pixels (8-bit thresholds 100,200), and Shannon entropy in bits of the 256-bin grayscale histogram. Field 1 in the listed group: edge_density, image_entropy."
+Artist,weighted_image_entropy,"Mean across currently charted songs, weighted by current score among songs with an observed value. Fraction of nonzero Canny edge pixels (8-bit thresholds 100,200), and Shannon entropy in bits of the 256-bin grayscale histogram. Field 2 in the listed group: edge_density, image_entropy."
+Artist,weighted_text_background_contrast,"Mean across currently charted songs, weighted by current score among songs with an observed value. Tesseract sparse-text mode 11 with English weights on a 640-pixel-wide RGB image, aspect ratio preserved. Keep nonempty word boxes with confidence ≥50. Count boxes and measure their union fraction. Contrast is the absolute difference of mean normalized luminance inside the union and in its surrounding 3-pixel ring. Contrast is missing without a usable ring; a valid image with zero detections has zero count and area. These are OCR box proxies. They depend on script, font and detection coverage. Field 3 in the listed group: text_region_count, text_area_ratio, text_background_contrast."
+Artist,weighted_clip_pc_01,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 1 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_02,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 2 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_03,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 3 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_04,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 4 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_05,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 5 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_06,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 6 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_07,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 7 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_08,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 8 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_09,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 9 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_10,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 10 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_11,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 11 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_12,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 12 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_13,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 13 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_14,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 14 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_15,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 15 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,weighted_clip_pc_16,"Mean across currently charted songs, weighted by current score among songs with an observed value. Coordinate 16 of the training-fitted PCA projection of the frozen CLIP embedding."
+Artist,valid_thumbnails,Number of current songs with eligible thumbnail measurements.
+Artist,thumbnail_coverage,Fraction of current songs with eligible thumbnail measurements.
+Artist,visual_diversity,"Mean pairwise cosine distance of covered CLIP vectors, missing with fewer than two."
+Artist,uploader_linked_songs,Number of current songs with eligible uploader links.
+Artist,uploader_song_coverage,Fraction of current songs with eligible uploader links.
+Artist,uploader_channel_ids,Distinct uploader IDs separated by vertical bars.
+Artist,uploader_channel_count,Number of distinct eligible uploader channels.
+Artist,uploader_snapshot_latest_utc,Latest collection timestamp of linked channels in UTC.
+Artist,uploader_snapshot_mean_subscribers,Available-value mean over distinct channels for subscribers. Retrospective snapshot.
+Artist,uploader_snapshot_n_subscribers,Number of distinct channels with an observed value for subscribers. Retrospective snapshot.
+Artist,uploader_snapshot_mean_total_views,Available-value mean over distinct channels for total views. Retrospective snapshot.
+Artist,uploader_snapshot_n_total_views,Number of distinct channels with an observed value for total views. Retrospective snapshot.
+Artist,uploader_snapshot_mean_video_count,Available-value mean over distinct channels for video count. Retrospective snapshot.
+Artist,uploader_snapshot_n_video_count,Number of distinct channels with an observed value for video count. Retrospective snapshot.

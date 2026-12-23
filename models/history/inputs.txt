@@ -1,0 +1,14 @@
+score_lag_0
+score_lag_1
+score_lag_2
+score_lag_3
+Indonesia
+Indonesia Domestic
+Malaysia
+Malaysia Chinese
+Malaysia Domestic
+Philippines
+Singapore
+Singapore Regional
+Thailand
+Vietnam

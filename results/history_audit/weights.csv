@@ -1,0 +1,55 @@
+file,level,period,model,train_rows,evaluated_rows,metric,value
+song_fixed_mean.joblib,Song,fixed,Mean,9590,2240,mae,0.2817289168404588
+song_fixed_ols.joblib,Song,fixed,OLS,9590,2240,mae,0.11460416261220262
+song_fixed_ridge.joblib,Song,fixed,Ridge,9590,2240,mae,0.11461237134623432
+song_fixed_lasso.joblib,Song,fixed,Lasso,9590,2240,mae,0.11496376953604659
+song_fixed_random_forest.joblib,Song,fixed,Random Forest,9590,2240,mae,0.11349492521892085
+song_fixed_extra_trees.joblib,Song,fixed,Extra Trees,9590,2240,mae,0.11397807007091601
+song_fixed_xgboost.joblib,Song,fixed,XGBoost,9590,2240,mae,0.11342681979652426
+song_fixed_lightgbm.joblib,Song,fixed,LightGBM,9590,2240,mae,0.11281555171413604
+song_fixed_catboost.joblib,Song,fixed,CatBoost,9590,2240,mae,0.1132818821852032
+song_2025-08-01_histgboost.joblib,Song,2025-08-01,HistGBoost,3190,2080,mae,0.10291138838825876
+song_2025-08-01_logistic.joblib,Song,2025-08-01,Logistic,3190,2080,brier,0.08372308679689211
+song_2025-08-01_trees.joblib,Song,2025-08-01,Trees,3190,2080,brier,0.08265863402372237
+song_2025-10-31_histgboost.joblib,Song,2025-10-31,HistGBoost,5270,2080,mae,0.10535676241291166
+song_2025-10-31_logistic.joblib,Song,2025-10-31,Logistic,5270,2080,brier,0.07436681251732427
+song_2025-10-31_trees.joblib,Song,2025-10-31,Trees,5270,2080,brier,0.07184651836877338
+song_2026-01-30_histgboost.joblib,Song,2026-01-30,HistGBoost,7350,2080,mae,0.12967670231870815
+song_2026-01-30_logistic.joblib,Song,2026-01-30,Logistic,7350,2080,brier,0.11471297907572986
+song_2026-01-30_trees.joblib,Song,2026-01-30,Trees,7350,2080,brier,0.11045278740456861
+song_2026-05-01_histgboost.joblib,Song,2026-05-01,HistGBoost,9430,2080,mae,0.10158530228820001
+song_2026-05-01_logistic.joblib,Song,2026-05-01,Logistic,9430,2080,brier,0.08347032876321651
+song_2026-05-01_trees.joblib,Song,2026-05-01,Trees,9430,2080,brier,0.08022106317331626
+song_2026-07-31_histgboost.joblib,Song,2026-07-31,HistGBoost,11510,2080,mae,0.1042687556370094
+song_2026-07-31_logistic.joblib,Song,2026-07-31,Logistic,11510,2080,brier,0.08901143955868616
+song_2026-07-31_trees.joblib,Song,2026-07-31,Trees,11510,2080,brier,0.08255309257652431
+song_2026-11-27_histgboost.joblib,Song,2026-11-27,HistGBoost,14230,480,mae,0.11069942408681316
+song_2026-11-27_logistic.joblib,Song,2026-11-27,Logistic,14230,480,brier,0.0878577792421544
+song_2026-11-27_trees.joblib,Song,2026-11-27,Trees,14230,480,brier,0.08407470255662307
+artist_fixed_mean.joblib,Artist,fixed,Mean,8499,1917,mae,0.34867824825566335
+artist_fixed_ols.joblib,Artist,fixed,OLS,8499,1917,mae,0.14113566277460746
+artist_fixed_ridge.joblib,Artist,fixed,Ridge,8499,1917,mae,0.14114810289719035
+artist_fixed_lasso.joblib,Artist,fixed,Lasso,8499,1917,mae,0.14144421730367446
+artist_fixed_random_forest.joblib,Artist,fixed,Random Forest,8499,1917,mae,0.1330496117210293
+artist_fixed_extra_trees.joblib,Artist,fixed,Extra Trees,8499,1917,mae,0.13385623044290462
+artist_fixed_xgboost.joblib,Artist,fixed,XGBoost,8499,1917,mae,0.13301551338123915
+artist_fixed_lightgbm.joblib,Artist,fixed,LightGBM,8499,1917,mae,0.1338182578925557
+artist_fixed_catboost.joblib,Artist,fixed,CatBoost,8499,1917,mae,0.13470646903993894
+artist_2025-08-01_histgboost.joblib,Artist,2025-08-01,HistGBoost,2900,1844,mae,0.11466551691261838
+artist_2025-08-01_logistic.joblib,Artist,2025-08-01,Logistic,2900,1844,brier,0.07778263107848166
+artist_2025-08-01_trees.joblib,Artist,2025-08-01,Trees,2900,1844,brier,0.07864289513362303
+artist_2025-10-31_histgboost.joblib,Artist,2025-10-31,HistGBoost,4744,1872,mae,0.12090035184907386
+artist_2025-10-31_logistic.joblib,Artist,2025-10-31,Logistic,4744,1872,brier,0.07315386483806258
+artist_2025-10-31_trees.joblib,Artist,2025-10-31,Trees,4744,1872,brier,0.07057351184043423
+artist_2026-01-30_histgboost.joblib,Artist,2026-01-30,HistGBoost,6616,1750,mae,0.15817477084925888
+artist_2026-01-30_logistic.joblib,Artist,2026-01-30,Logistic,6616,1750,brier,0.10730655301476844
+artist_2026-01-30_trees.joblib,Artist,2026-01-30,Trees,6616,1750,brier,0.10390048556754153
+artist_2026-05-01_histgboost.joblib,Artist,2026-05-01,HistGBoost,8366,1761,mae,0.12950076464299393
+artist_2026-05-01_logistic.joblib,Artist,2026-05-01,Logistic,8366,1761,brier,0.07237357491741722
+artist_2026-05-01_trees.joblib,Artist,2026-05-01,Trees,8366,1761,brier,0.06910017980340664
+artist_2026-07-31_histgboost.joblib,Artist,2026-07-31,HistGBoost,10127,1780,mae,0.12615576376180002
+artist_2026-07-31_logistic.joblib,Artist,2026-07-31,Logistic,10127,1780,brier,0.08285512926883694
+artist_2026-07-31_trees.joblib,Artist,2026-07-31,Trees,10127,1780,brier,0.07808505037795033
+artist_2026-11-27_histgboost.joblib,Artist,2026-11-27,HistGBoost,12464,422,mae,0.12932465827242917
+artist_2026-11-27_logistic.joblib,Artist,2026-11-27,Logistic,12464,422,brier,0.08068865631348844
+artist_2026-11-27_trees.joblib,Artist,2026-11-27,Trees,12464,422,brier,0.07806129937650581
